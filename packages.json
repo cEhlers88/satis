@@ -1,0 +1,18 @@
+{
+    "packages": [],
+    "includes": {
+        "include/all$3eb2ae335d69b762e75b9fc0ec28af7febc203d4.json": {
+            "sha1": "3eb2ae335d69b762e75b9fc0ec28af7febc203d4"
+        }
+    },
+    "metadata-url": "/satis/p2/%package%.json",
+    "available-packages": [
+        "cehlers88/analytics-calendar-bundle",
+        "cehlers88/analytics-core",
+        "cehlers88/analytics-develope-bundle",
+        "cehlers88/analytics-documents-bundle",
+        "cehlers88/analytics-fibu-bundle",
+        "cehlers88/analytics-infrastructure-bundle",
+        "cehlers88/analytics-recruitment-bundle"
+    ]
+}
